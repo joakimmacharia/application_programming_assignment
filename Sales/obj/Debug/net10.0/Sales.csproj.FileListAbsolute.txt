@@ -1,0 +1,14 @@
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Sales\bin\Debug\net10.0\Sales.exe
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Sales\bin\Debug\net10.0\Sales.deps.json
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Sales\bin\Debug\net10.0\Sales.runtimeconfig.json
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Sales\bin\Debug\net10.0\Sales.dll
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Sales\bin\Debug\net10.0\Sales.pdb
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Sales\obj\Debug\net10.0\Sales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Sales\obj\Debug\net10.0\Sales.AssemblyInfoInputs.cache
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Sales\obj\Debug\net10.0\Sales.AssemblyInfo.cs
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Sales\obj\Debug\net10.0\Sales.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Sales\obj\Debug\net10.0\Sales.dll
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Sales\obj\Debug\net10.0\refint\Sales.dll
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Sales\obj\Debug\net10.0\Sales.pdb
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Sales\obj\Debug\net10.0\Sales.genruntimeconfig.cache
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Sales\obj\Debug\net10.0\ref\Sales.dll

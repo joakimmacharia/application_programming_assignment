@@ -1,0 +1,14 @@
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Guessnumber\bin\Debug\net10.0\Guessnumber.exe
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Guessnumber\bin\Debug\net10.0\Guessnumber.deps.json
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Guessnumber\bin\Debug\net10.0\Guessnumber.runtimeconfig.json
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Guessnumber\bin\Debug\net10.0\Guessnumber.dll
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Guessnumber\bin\Debug\net10.0\Guessnumber.pdb
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Guessnumber\obj\Debug\net10.0\Guessnumber.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Guessnumber\obj\Debug\net10.0\Guessnumber.AssemblyInfoInputs.cache
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Guessnumber\obj\Debug\net10.0\Guessnumber.AssemblyInfo.cs
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Guessnumber\obj\Debug\net10.0\Guessnumber.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Guessnumber\obj\Debug\net10.0\Guessnumber.dll
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Guessnumber\obj\Debug\net10.0\refint\Guessnumber.dll
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Guessnumber\obj\Debug\net10.0\Guessnumber.pdb
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Guessnumber\obj\Debug\net10.0\Guessnumber.genruntimeconfig.cache
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Guessnumber\obj\Debug\net10.0\ref\Guessnumber.dll

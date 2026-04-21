@@ -1,0 +1,14 @@
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Creditworth\bin\Debug\net10.0\Creditworth.exe
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Creditworth\bin\Debug\net10.0\Creditworth.deps.json
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Creditworth\bin\Debug\net10.0\Creditworth.runtimeconfig.json
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Creditworth\bin\Debug\net10.0\Creditworth.dll
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Creditworth\bin\Debug\net10.0\Creditworth.pdb
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Creditworth\obj\Debug\net10.0\Creditworth.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Creditworth\obj\Debug\net10.0\Creditworth.AssemblyInfoInputs.cache
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Creditworth\obj\Debug\net10.0\Creditworth.AssemblyInfo.cs
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Creditworth\obj\Debug\net10.0\Creditworth.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Creditworth\obj\Debug\net10.0\Creditworth.dll
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Creditworth\obj\Debug\net10.0\refint\Creditworth.dll
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Creditworth\obj\Debug\net10.0\Creditworth.pdb
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Creditworth\obj\Debug\net10.0\Creditworth.genruntimeconfig.cache
+C:\Users\ADMIN\Desktop\ApplicationAssignment\Creditworth\obj\Debug\net10.0\ref\Creditworth.dll
